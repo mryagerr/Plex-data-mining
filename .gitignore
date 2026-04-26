@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+output/
+*.json
+!sample_*.json
+.DS_Store
+.idea/
+.vscode/
